@@ -19,13 +19,12 @@
 ## Conference Technical Committee
 
 + Senior Area Chair: ACMMM 2025/2026
-+ Area Chair: NeurIPS 2026, ACMMM 2018/2019/2020/2021/2022, ICPR 2016/2020
++ Area Chair: ICCV 2027, NeurIPS 2026, ACMMM 2018/2019/2020/2021/2022, ICPR 2016/2020
 + Senior PC member: AAAI 2022/2023
 + PC member: ACMMM/CVPR/ICCV/ECCV/IJCAI/AAAI/ICMR/BMVC/CBMI/...
 
 ## Memberships
 
 + CCF多媒体技术专业委员会委员
-+ 北京图象图形学学会第七届理事会理事
 + ACM
 + IEEE
